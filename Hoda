@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>سایت من</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      background-color: #f7f7f7;
+    }
+    h1 {
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>سلام به سایت من خوش اومدی 🌸</h1>
+  <p>این اولین سایتیه که با HTML ساختم!</p>
+</body>
+</html>
